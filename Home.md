@@ -19,3 +19,5 @@ Feedback/thoughts:
 - line up N+1 prizes in array in descending order of value (N = characters per team), assign one to each character in order (so theoretically you can get 2 to 1 advantages). Then you don't know $leftsiders/$rightsiders for HighestWin().
 
 - stages have "side objectives" that other stats can get, increasing hope?
+
+- drop downs that only become available after passing certain checkpoints? You could have the submission process be a string that is output and copied to clipboard automatically and the pasted into submission form
