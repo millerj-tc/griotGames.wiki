@@ -20,4 +20,6 @@ Feedback/thoughts:
 
 - stages have "side objectives" that other stats can get, increasing hope?
 
-- drop downs that only become available after passing certain checkpoints? You could have the submission process be a string that is output and copied to clipboard automatically and the pasted into submission form
+- drop downs that only become available after passing certain checkpoints? Combine roster and "inline" (output) choices. 
+
+- You could have the submission process be a string that is output and copied to clipboard automatically and the pasted into submission form
