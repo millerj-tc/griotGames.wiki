@@ -31,3 +31,5 @@ Feedback/thoughts:
 - let people "unlock" character bios like Kingdom Hearts etc. (start short)
 
 - more breaks in output from disqualifications and inline choices. Inline choices have to be symmetrical -- both teams subject to same requirement for accessing it. Will need functions for computer randomly making a choice.
+
+- characters with energy that depletes over time, power that builds over time.
