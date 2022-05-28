@@ -1,5 +1,7 @@
 Feedback/thoughts:
 
+- have the sidequests happen alongside but independent of the "conflict" stages, so that they are never affected by the other team's choices.
+
 - people like figuring out relationships. Make relationships change over time.
 
 - put out stats about who gets to which check points/uncovers which stats/fills in journals, etc
