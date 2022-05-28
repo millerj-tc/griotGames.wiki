@@ -1,5 +1,7 @@
 Feedback/thoughts:
 
+- some other side quests like completion %, speed running, maybe even circlestory voting on characters motivations or unknown mysteries.
+
 - allow some elements to be known completionist quests, but some things unknown so it's a surprise for the most dedicated grinders.
 
 - build people's confidence by letting them play the "prequalifiers" -- non competitive puzzles where you get to know the characters with less output text and maybe fewer character choices. this also lets you put more complexity into the "tournament simulation" because people can learn some things in the prequalifiers.
