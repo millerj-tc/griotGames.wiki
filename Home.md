@@ -1,5 +1,7 @@
 Feedback/thoughts:
 
+- people like figuring out relationships. Make relationships change over time.
+
 - put out stats about who gets to which check points/uncovers which stats/fills in journals, etc
 
 - some other side quests like completion %, speed running, maybe even circlestory voting on characters motivations or unknown mysteries.
