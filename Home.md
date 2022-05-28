@@ -1,5 +1,7 @@
 Feedback/thoughts:
 
+- put out stats about who gets to which check points/uncovers which stats/fills in journals, etc
+
 - some other side quests like completion %, speed running, maybe even circlestory voting on characters motivations or unknown mysteries.
 
 - allow some elements to be known completionist quests, but some things unknown so it's a surprise for the most dedicated grinders.
