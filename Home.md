@@ -23,3 +23,9 @@ Feedback/thoughts:
 - drop downs that only become available after passing certain checkpoints? Combine roster and "inline" (output) choices. 
 
 - You could have the submission process be a string that is output and copied to clipboard automatically and the pasted into submission form
+
+- location/stage specific clue dialog
+
+- character "trumps": Gerard has low power, but wins power contests vs x,y,z with special output text
+
+- let people "unlock" character bios like Kingdom Hearts etc. (start short)
