@@ -29,3 +29,5 @@ Feedback/thoughts:
 - character "trumps": Gerard has low power, but wins power contests vs x,y,z with special output text
 
 - let people "unlock" character bios like Kingdom Hearts etc. (start short)
+
+- more breaks in output from disqualifications and inline choices. Inline choices have to be symmetrical -- both teams subject to same requirement for accessing it. Will need functions for computer randomly making a choice.
