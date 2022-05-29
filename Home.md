@@ -2,6 +2,8 @@
 
 ## STAGE DESIGN
 
+- left pool vs right pool? Submit two rosters for contest?
+
 - More disqualifiers -- break stages into phases (prep, earlygame, teamfight, etc.) where stats/moves consistently matter in the same way. Maybe this is how you create the win con spread. If you get swept in 80-100% of a given phase across all locations then you insta-lose. So you have to be winning somewhere to advance.
 
 - line up N+1 prizes in array in descending order of value (N = characters per team), assign one to each character in order (so theoretically you can get 2 to 1 advantages). Then you don't know $leftsiders/$rightsiders for HighestWin().
@@ -9,6 +11,8 @@
 - challenges with ranked stats (NPCs) allow you a lot more flexibility for stat checks that don't have to be relative between teams. Bonus for being >1 MEAN+STD or <1 MEAN-STD (move through challenge more quickly.) Bonus for winning Charisma stage could be recruiting NPC (and npc also has certain preferences where they will always side with x.) You don't explicitly need an NPC I guess, you could just know that X stage requires you to at least be above Y character...
 
 ## OTHER POWERS
+
+- charisma + stakes win over powerful characters/NPCs
 
 - consumable attacks/moves that have types that interact with other moves/game objects
 
