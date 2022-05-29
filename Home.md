@@ -42,6 +42,8 @@ _- drop downs that only become available after passing certain checkpoints? Comb
 
 ## SUBMISSION/INFO/AWARDS/ETC.
 
+- Change it so that there are are progressively released "levels" that you can solve. Each one feeds into the large puzzle at the end.
+
 - You could have the submission process be a string that is output and copied to clipboard automatically and the pasted into submission form.
 
 - submission button let's you choose bug or submission
