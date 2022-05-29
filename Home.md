@@ -10,6 +10,8 @@
 
 ## OTHER POWERS
 
+- consumable attacks/moves that have types that interact with other moves/game objects
+
 - character "trumps": Gerard has low power, but wins power contests vs x,y,z with special output text
 
 - power that act more like magic FX? (skip stages/checks?)
