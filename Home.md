@@ -22,6 +22,8 @@
 
 ## INLINE CHOICES
 
+- first have non-contest puzzles (recruitment) that define pool. Then have different "events"/challenges that you can submit separate rosters for. Only people who put in a lot of time will have access to higher level events and will have to split their time. Maybe even require certain number of simulation runs to access higher level events. Or submit a comp that beats certain semi-optimized comps.
+
 - have the sidequests happen alongside but independent of the "conflict" stages, so that they are never affected by the other team's choices. both players get same symmetrical choice at unlocked stages. Need function for computer to randomly choose choice
 
 - build people's confidence by letting them play the "prequalifiers" (pre-tournament storylines?) -- non competitive puzzles where you get to know the characters with less output text and maybe fewer character choices. this also lets you put more complexity into the "tournament simulation" because people can learn some things in the prequalifiers.
