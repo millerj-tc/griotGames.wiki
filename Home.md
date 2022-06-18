@@ -64,3 +64,8 @@ _- drop downs that only become available after passing certain checkpoints? Comb
 
 - allow some elements to be known completionist quests, but some things unknown so it's a surprise for the most dedicated grinders.
 - you could have the evaluation mechanism treat the characters more like AI with deterministic behaviors ("moves") that they use in certain situations?
+
+# LINKS
+https://belief-driven-design.com/decouple-your-code-with-dependency-injection-77b8d39cc93/
+
+https://www.yegor256.com/2018/09/18/fear-of-coupling.html
